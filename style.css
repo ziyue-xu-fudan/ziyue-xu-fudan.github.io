@@ -46,6 +46,18 @@ header span { color: #57635f; }
   border-radius: 3px;
 }
 .bio { grid-area: copy; max-width: 57ch; }
+.experience { grid-column: 1 / -1; margin-top: 1rem; }
+.experience h2 { margin: 0 0 .7rem; font-size: 1.3rem; font-weight: 500; }
+.experience ul { margin: 0; padding: 0; list-style: none; }
+.experience li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  padding: .65rem 0;
+  border-top: 1px solid #d9ded9;
+}
+.experience strong { font-weight: 600; }
+.experience li span { grid-column: 1; font-size: .93rem; }
+.experience small { grid-column: 2; grid-row: 1; color: #57635f; }
 p { margin: 0 0 1rem; }
 address { display: flex; flex-wrap: wrap; gap: .25rem 1.15rem; margin-top: 1.65rem; font-style: normal; }
 a { color: #29574b; text-decoration-thickness: 1px; text-underline-offset: .2em; }
@@ -60,4 +72,6 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
   }
   header { align-self: center; }
   .portrait { aspect-ratio: 4 / 5; }
+  .experience li { grid-template-columns: 1fr; }
+  .experience small { grid-column: 1; grid-row: auto; }
 }
