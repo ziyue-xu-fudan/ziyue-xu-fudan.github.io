@@ -51,10 +51,23 @@ header span { color: #57635f; }
 .cv-section ul { margin: 0; padding: 0; list-style: none; }
 .cv-section li {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: .9rem;
+  align-items: start;
   padding: .65rem 0;
   border-top: 1px solid #d9ded9;
 }
+.institution-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  padding: 3px;
+  border-radius: 5px;
+  mix-blend-mode: multiply;
+}
+.cv-details { display: grid; }
 .cv-section strong { font-weight: 600; }
 .cv-section li span { font-size: .93rem; }
 .cv-section small { color: #57635f; }
@@ -72,4 +85,5 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
   }
   header { align-self: center; }
   .portrait { aspect-ratio: 4 / 5; }
+  .cv-section li { grid-template-columns: 2.5rem minmax(0, 1fr); gap: .7rem; }
 }
